@@ -11,7 +11,11 @@
 
 ---
 
+<<<<<<< Updated upstream
 **体制备考**：<p align="center">  🐻‍❄️ [公考是什么](https://github.com/miss-mumu/developer2gwy/blob/main/doc/nav/%E5%85%AC%E8%80%83%E6%98%AF%E4%BB%80%E4%B9%88.md) |  🦫 [怎么高效准备](https://github.com/miss-mumu/developer2gwy/blob/main/doc/nav/%E6%80%8E%E4%B9%88%E9%AB%98%E6%95%88%E5%87%86%E5%A4%87.md) | 🐾 [公考资源分享](https://www.gongkaoshequ.com/cate/3_16_17_18_19_20/seq/0) | 🦮 [应用APP推荐](https://www.gongkaoshequ.com/thread/168) | 🦘 [考公全程服务]() </p>
+=======
+**体制备考牛逼**：<p align="center">  🐻‍❄️ [公考是什么](https://github.com/miss-mumu/developer2gwy/blob/main/doc/nav/%E5%85%AC%E8%80%83%E6%98%AF%E4%BB%80%E4%B9%88.md) |  🦫 [怎么高效准备](https://github.com/miss-mumu/developer2gwy/blob/main/doc/nav/%E6%80%8E%E4%B9%88%E9%AB%98%E6%95%88%E5%87%86%E5%A4%87.md) | 🐾 [公考资源分享](https://www.gongkaoshequ.com/cate/3_16_17_18_19_20/seq/0) | 🦮 [应用APP推荐](https://www.gongkaoshequ.com/thread/168) | 🦘 [考公全程服务]() </p>
+>>>>>>> Stashed changes
 
 **体制生活**：<p align="center">  🦦 [工作环境](https://github.com/miss-mumu/developer2gwy/blob/main/doc/nav/%E5%B7%A5%E4%BD%9C%E7%8E%AF%E5%A2%83.md) | 🦥 [工作内容](https://github.com/miss-mumu/developer2gwy/blob/main/doc/nav/%E5%B7%A5%E4%BD%9C%E5%86%85%E5%AE%B9.md) | 🐿️ [晋升路径](https://github.com/miss-mumu/developer2gwy/blob/main/doc/nav/%E6%99%8B%E5%8D%87%E8%B7%AF%E5%BE%84.md) | 🐇 [人际关系](https://github.com/miss-mumu/developer2gwy/blob/main/doc/nav/%E4%BA%BA%E9%99%85%E5%85%B3%E7%B3%BB.md) | 🦌 [核心竞争力](https://github.com/miss-mumu/developer2gwy/blob/main/doc/nav/%E6%A0%B8%E5%BF%83%E7%AB%9E%E4%BA%89%E5%8A%9B.md) 
 | 🐥 [薪资待遇](https://www.gongkaoshequ.com/cate/24/seq/0)</p>
